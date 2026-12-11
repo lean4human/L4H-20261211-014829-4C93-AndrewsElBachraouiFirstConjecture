@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The coefficient at degree zero is zero because each term starts with a positive power of the variable.",
+      "clause": "universal-nonnegativity",
+      "conclusion": "The Lean inequality places zero on the left of a weak comparison and the integer coefficient on the right.",
+      "definitions": "The coefficient of the truncated integer series represents the C-prime coefficient in equation (1.2) at second parameter one.",
+      "dependencies": "Section 1 defines positive series by weak coefficient inequalities, and the exact coefficient realization follows from the two truncations.",
+      "hypotheses": "The source conjecture includes the zero first parameter and gives no further condition on either quantified input.",
+      "nonvacuity": "Every natural-number pair occurs in the assertion. In particular, the pair with first parameter zero and degree seven gives a genuine test.",
+      "quantifiers": "Both the first parameter and the coefficient degree range independently over all natural numbers.",
+      "scope_and_credit": "This is the affirmative proposition of Andrews and El Bachraoui’s Conjecture 1 in their original paper, page 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite product includes index zero. That index retains the degree-zero numerator factor when both the summation index and first parameter are zero.",
+      "clause": "q-pochhammer-products",
+      "conclusion": "The individual numerator factors in Lean have exponents equal to the two source starting exponents plus twice the factor index.",
+      "definitions": "The displayed pair notation multiplies two products with step two, implemented as the two factors containing one minus a power of the variable.",
+      "dependencies": "The product identity uses multiplication of integer formal power series and finite coefficient convolution in Mathlib.",
+      "hypotheses": "The source product parameters used here are monomials of nonnegative degree, with the zero degree permitted for the second numerator factor.",
+      "nonvacuity": "Each omitted numerator factor has exponent above the target degree, so inserting it leaves the required coefficient unchanged.",
+      "quantifiers": "Each source product ranges over all nonnegative factor indices. The finite product uses all indices from zero through the coefficient degree.",
+      "scope_and_credit": "The product convention comes from the opening notation on page 1, specialized to the base equal to the square of the variable.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Omitted summands have starting degree above the requested degree. Every omitted reciprocal factor agrees with one through the requested degree.",
+      "clause": "specialized-generating-series",
+      "conclusion": "The resulting finite sum has the same coefficient in the requested degree as the formal generating function in equation (1.2) at second parameter one.",
+      "definitions": "For each positive denominator exponent, divisibility of the degree gives the coefficients of its geometric inverse. Squaring gives the reciprocal of the squared factor.",
+      "dependencies": "Geometric inversion and coefficientwise stabilization justify the formal series interpretation. The source formula uses precisely these two numerator products and the squared denominator.",
+      "hypotheses": "Setting the second parameter to one yields outer power two times the summation index plus one. Each denominator exponent is a positive odd integer.",
+      "nonvacuity": "The geometric coefficients are defined in every degree, and a denominator factor has constant one for every retained summation and product index.",
+      "quantifiers": "The outer sum begins at zero. For each coefficient degree, Lean retains the summation indices from zero through that degree.",
+      "scope_and_credit": "The sum is Andrews and El Bachraoui’s equation (1.2) specialized according to Conjecture 1. Their equation (1.3) addresses the D-prime series.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first summand is zero at the zero parameter because of its constant numerator factor. All denominator factors remain invertible with constant coefficient one.",
+      "clause": "zero-parameter",
+      "conclusion": "The frozen goal keeps the zero case in the universal inequality. Its coefficient in degree seven is minus one under the recorded product formula.",
+      "definitions": "At first parameter zero, the second numerator exponent is twice the sum of the two indices. Its factor at both indices zero vanishes.",
+      "dependencies": "This extension uses the product formula directly and the geometric representation of its denominator. It requires only the same coefficientwise truncation as the other cases.",
+      "hypotheses": "Conjecture 1 explicitly extends the first-parameter range to zero. The paper introduces its combinatorial interpretation with positive parameters.",
+      "nonvacuity": "The remaining summands define the series at the zero parameter. The degree-seven contributions from summation indices one, two and three are minus two, zero and one.",
+      "quantifiers": "The explicit natural-number quantifier binds the first parameter at zero and still includes every natural coefficient degree.",
+      "scope_and_credit": "The zero case is part of the range printed by Andrews and El Bachraoui in Conjecture 1. The degree-seven calculation checks that published range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a37599b8c9bda40d3a844daf1a11390edc27b6b67390e367b2c4b90f0941c6e5",
+  "repository": "lean4human/L4H-20261211-014829-4C93-AndrewsElBachraouiFirstConjecture",
+  "reviewer_operation": "site-review-TCAucuu-gEf9jiCPxwW3xGexFRG-vFfJGxd1EwSKmOo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 3 states Conjecture 1 for every nonnegative first parameter at second parameter one. Page 1 defines positivity and provides the C-prime generating function and product notation. The clauses cover the two universal natural-number quantifiers, the weak inequality, all numerator and denominator factors, and the zero case. The geometric factors invert the positive-exponent denominator factors and both truncations preserve the selected coefficient. These observations establish that the frozen Lean proposition has the same content and direction as the original conjecture.",
+  "source_digest": "f58bc3f32900c3dcb4926f3a0c11c2dd4a431b072df45d5d69f699ea936b6334",
+  "target_id": "proposition"
+}
