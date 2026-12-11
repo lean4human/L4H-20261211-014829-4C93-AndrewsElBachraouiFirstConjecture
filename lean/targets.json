@@ -24,6 +24,30 @@
           "value": "这项猜想研究一族双色分拆生成函数的系数符号。第一版写出的参数范围包含零。取该参数时，七次项系数为负，因此原文命题被反例否定。"
         }
       },
+      "review": {
+        "boundary_cases": "The outer prefactor has positive degree, so the coefficient at degree zero is zero. With first parameter zero, the first summand vanishes identically because its numerator contains one minus the zeroth power. Every denominator factor continues to have constant coefficient one.",
+        "correspondence": {
+          "conclusion": "The Lean comparison says that the integer coefficient at every degree is at least zero. This is the affirmative proposition stated in the paper.",
+          "correspondence": "The factors in the finite product coincide with the factors of the source series. Summands beyond the degree bound have larger initial degree. Factors beyond the product bound agree with one through the degree being extracted.",
+          "definitions": "Equation (1.2) uses two infinite numerator products with step two and a squared product with odd starting exponent in the denominator. Each reciprocal factor is the geometric series with coefficient one exactly at multiples of its positive exponent.",
+          "hypotheses": "The coefficient index and first parameter are natural numbers. The second parameter is fixed to one. The explicit nonnegative range in Conjecture 1 determines the boundary interpretation of its product formula.",
+          "reviewer": "site-review-TCAucuu-gEf9jiCPxwW3xGexFRG-vFfJGxd1EwSKmOo",
+          "scope": "The target is the full original Conjecture 1 in arXiv version one, with zero included. Conjecture 2 fixes both parameters to other values, and Conjectures 3 through 5 concern the D-prime series. The combinatorial interpretations for positive parameters give context.",
+          "source_statement": "Conjecture 1 on page 3 asserts positivity of the C-prime series for each nonnegative first parameter with second parameter one. Section 1 defines positivity as nonnegativity of every coefficient."
+        },
+        "dependencies": "The formalization uses Mathlib integer formal power series, the monomial variable, coefficient extraction and finite sums and products. Its interpretation follows directly from the geometric series and coefficientwise stabilization of the infinite products.",
+        "domains": "The two universally bound inputs are natural numbers and the extracted coefficient is an integer. The source definition of positivity is the same ordered comparison in each degree.",
+        "evidence": {
+          "audit_sha256": "efe5afc992948c0773f6020abd1b6135baa75b92b340b2c5991e36126922a2a5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a37599b8c9bda40d3a844daf1a11390edc27b6b67390e367b2c4b90f0941c6e5"
+        },
+        "nonvacuity": "The quantifiers have no side conditions. The product defines every required coefficient, including first parameter zero and degree seven, for which direct truncation gives minus one.",
+        "preparer": "site-publication-8822a7d30174d45042d814e61925b6d67fbc5488",
+        "reviewer": "site-review-TCAucuu-gEf9jiCPxwW3xGexFRG-vFfJGxd1EwSKmOo",
+        "source_sha256": "f58bc3f32900c3dcb4926f3a0c11c2dd4a431b072df45d5d69f699ea936b6334",
+        "target_digest": "17400395bd309a6ab9886935d94a7966fd1d539a6a8211497cd84557b2e90283"
+      },
       "source": {
         "authors": [
           "George E. Andrews",
@@ -35,7 +59,7 @@
         "revision": "8822a7d30174d45042d814e61925b6d67fbc5488",
         "sha256": "f58bc3f32900c3dcb4926f3a0c11c2dd4a431b072df45d5d69f699ea936b6334"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "17400395bd309a6ab9886935d94a7966fd1d539a6a8211497cd84557b2e90283"
     }
   }
