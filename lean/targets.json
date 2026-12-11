@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-014829-4C93-AndrewsElBachraouiFirstConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Andrews and El Bachraoui conjectured that for all nonnegative integers $k$ and $n$, the coefficient $C'(k,1,n)$ is nonnegative.\n\n$$\n\\forall k,n\\in\\mathbb{Z}_{\\ge 0},\\qquad C'(k,1,n)\\ge 0.\n$$",
+          "title": "Nonnegativity in Andrews and El Bachraoui’s first two-color partition conjecture",
+          "value": "The conjecture addresses coefficient signs for a family of generating functions for two-color partitions. The exact range printed in the first version includes zero. At that parameter the coefficient in degree seven is negative, which refutes the printed conjecture."
+        },
+        "zh": {
+          "statement": "Andrews 与 El Bachraoui 猜想，对于所有非负整数 $k$ 和 $n$，系数 $C'(k,1,n)$ 都非负。\n\n$$\n\\forall k,n\\in\\mathbb{Z}_{\\ge 0},\\qquad C'(k,1,n)\\ge 0.\n$$",
+          "title": "Andrews 与 El Bachraoui 的双色分拆系数非负性猜想一",
+          "value": "这项猜想研究一族双色分拆生成函数的系数符号。第一版写出的参数范围包含零。取该参数时，七次项系数为负，因此原文命题被反例否定。"
+        }
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Conjecture 1 in Section 2 on page 3. Equation (1.2) and the definition of positivity in Section 1 on page 1.",
+        "path": "README.md",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui posed the conjecture in the first arXiv version. Equations (2.2), (2.3) and (2.5) and Theorem 3 in that paper establish the first four positive parameter cases at multiplicity one.",
+        "revision": "8822a7d30174d45042d814e61925b6d67fbc5488",
+        "sha256": "f58bc3f32900c3dcb4926f3a0c11c2dd4a431b072df45d5d69f699ea936b6334"
+      },
+      "state": "preparing",
+      "target_digest": "17400395bd309a6ab9886935d94a7966fd1d539a6a8211497cd84557b2e90283"
+    }
+  }
 }
